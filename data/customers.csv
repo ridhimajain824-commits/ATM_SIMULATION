@@ -1,0 +1,3 @@
+customerId,name,pin,accountType,accountNumber,balance
+C101,Aarav,1234,SAVINGS,1001001,8000.0
+C102,Meera,2345,CURRENT,1001002,15000.0
