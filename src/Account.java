@@ -15,3 +15,4 @@ public abstract class Account {
     public abstract void withdraw(double amount) throws InvalidAmountException, InsufficientFundsException;
     public abstract String getAccountType();
 }
+// this method displays the account balance
